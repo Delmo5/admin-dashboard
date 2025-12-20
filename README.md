@@ -11,7 +11,6 @@ Features:
 
 - **TypeScript** - Full type safety throughout the application
 
-## Features
 
 ### Authentication
 - **Fake Login System**: Simple authentication without a backend
@@ -54,7 +53,7 @@ Features:
 
 4. **Open your browser**
    
-   Navigate to `http://localhost:5173/` (or the port shown in terminal)
+   Go to `http://localhost:5173/` 
 
 
 ## Scripts
